@@ -1,0 +1,23 @@
+{
+  "name": "learning-first-build",
+  "owner": {
+    "name": "FSayedio"
+  },
+  "metadata": {
+    "description": "Build a real project with an agent and understand how it works as you go.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "learning-first-build",
+      "description": "Work one feature at a time, preview each command before it runs, follow one example through the code, and finish with evidence you can explain.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "homepage": "https://github.com/FSayedio/learning-first-build",
+      "skills": [
+        "./skills/learning-first-build"
+      ]
+    }
+  ]
+}
