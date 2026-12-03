@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="458" viewBox="0 0 780 458" role="img">
+<g transform="translate(10,10)">
+<rect width="760" height="209" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h740 a10 10 0 0 1 10 10 v24 h-760 z" fill="#161b22"/>
+<line x1="0" y1="34" x2="760" y2="34" stroke="#30363d"/>
+<circle cx="18" cy="17" r="6" fill="#ff5f57"/>
+<circle cx="36" cy="17" r="6" fill="#febc2e"/>
+<circle cx="54" cy="17" r="6" fill="#28c840"/>
+<text x="380.0" y="22" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Before · reproduced</text>
+<text x="18" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e"># Before: import two overlapping exports</tspan></text>
+<text x="18" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#7ee787" font-weight="600">$ </tspan><tspan fill="#e6edf3">python3 importer.py data/export_mon.csv data/export_tue.csv</tspan></text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">data/export_mon.csv: inserted 2</tspan></text>
+<text x="18" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">data/export_tue.csv: inserted 2</tspan></text>
+<text x="18" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#ff7b72" font-weight="600">total rows: 4</tspan></text>
+<text x="18" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#7ee787" font-weight="600">$ </tspan><tspan fill="#e6edf3">sqlite3 weather.db "SELECT … HAVING COUNT(*) &gt; 1"</tspan></text>
+<text x="18" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#ff7b72" font-weight="600">KSEA|50|2</tspan><tspan fill="#8b949e">   ← observation 50 stored twice</tspan></text>
+</g>
+<g transform="translate(10,239)">
+<rect width="760" height="209" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h740 a10 10 0 0 1 10 10 v24 h-760 z" fill="#161b22"/>
+<line x1="0" y1="34" x2="760" y2="34" stroke="#30363d"/>
+<circle cx="18" cy="17" r="6" fill="#ff5f57"/>
+<circle cx="36" cy="17" r="6" fill="#febc2e"/>
+<circle cx="54" cy="17" r="6" fill="#28c840"/>
+<text x="380.0" y="22" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">After · verified</text>
+<text x="18" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e"># After: same files, same command</tspan></text>
+<text x="18" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#7ee787" font-weight="600">$ </tspan><tspan fill="#e6edf3">python3 importer.py data/export_mon.csv data/export_tue.csv</tspan></text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">data/export_mon.csv: inserted 2, skipped 0 duplicate(s)</tspan></text>
+<text x="18" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">data/export_tue.csv: inserted 1, </tspan><tspan fill="#3fb950" font-weight="600">skipped 1 duplicate(s)</tspan></text>
+<text x="18" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">total rows: 3</tspan></text>
+<text x="18" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#7ee787" font-weight="600">$ </tspan><tspan fill="#e6edf3">sqlite3 weather.db "SELECT … HAVING COUNT(*) &gt; 1"</tspan><tspan fill="#8b949e">; echo "exit: $?"</tspan></text>
+<text x="18" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">exit: 0</tspan><tspan fill="#8b949e">   ← query ran, no duplicates left</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="334" viewBox="0 0 880 334" role="img">
+<g transform="translate(10,10)">
+<rect width="860" height="314" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h840 a10 10 0 0 1 10 10 v24 h-860 z" fill="#161b22"/>
+<line x1="0" y1="34" x2="860" y2="34" stroke="#30363d"/>
+<circle cx="18" cy="17" r="6" fill="#ff5f57"/>
+<circle cx="36" cy="17" r="6" fill="#febc2e"/>
+<circle cx="54" cy="17" r="6" fill="#28c840"/>
+<text x="430.0" y="22" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Claude Code · learning-first-build session (excerpt)</text>
+<text x="18" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#79c0ff">Following one row: </tspan><tspan fill="#e6edf3">KSEA,50,2026-11-30T11:00,7.9  (from export_tue.csv)</tspan></text>
+<text x="18" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e">1. __main__        gets data/export_tue.csv from sys.argv → import_csv</tspan></text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e">2. csv.DictReader  turns the line into a dict of strings</tspan></text>
+<text x="18" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e">3. import_csv      converts types → ("KSEA", 50, "2026-11-30T11:00", 7.9)</tspan></text>
+<text x="18" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e">4. observations    only unique rule is the autoincrement id → </tspan><tspan fill="#ff7b72" font-weight="600">second copy</tspan></text>
+<text x="18" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#8b949e">5. import_csv      inserted += 1 runs for every row → "inserted 2"</tspan></text>
+<text x="18" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#d29922">Question: </tspan><tspan fill="#e6edf3">should a repeated (station, observation_no) be skipped or overwrite?</tspan></text>
+<text x="18" y="229" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">  A. Keep the first, skip repeats  </tspan><tspan fill="#8b949e">simple; ignores later corrections</tspan></text>
+<text x="18" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">  B. Latest export wins            </tspan><tspan fill="#8b949e">picks up corrections; old files overwrite</tspan></text>
+<text x="18" y="271" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">Recommendation: A. </tspan><tspan fill="#e6edf3">Your overlapping rows are identical, so these look</tspan></text>
+<text x="18" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">like overlapping windows, not corrections.</tspan></text>
+</g>
+</svg>
